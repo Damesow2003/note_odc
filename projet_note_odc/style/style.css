@@ -1,0 +1,280 @@
+/* Styles de base */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+header {
+    background-color:#FF7D00;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+header h1 i {
+    margin-right: 10px;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #333;
+    color: white;
+}
+
+footer i {
+    margin-right: 5px;
+}
+
+/* Zones du quiz */
+.zoneOptions {
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.zoneQuestion {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.zoneQuestion i {
+    margin-right: 8px;
+    color: #FF7D00;
+}
+
+.zoneProposition {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+.zoneReponses {
+    margin-bottom: 1.5rem;
+}
+
+.reponses-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.btnReponse {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    border: 2px solid #FF7D00;
+    background-color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.3s;
+    text-align: left;
+}
+
+.btnReponse:hover {
+    background-color: #e8f5e9;
+}
+
+.btnReponse.correct {
+    background-color:  #45a049;
+    color: white;
+}
+
+.btnReponse.incorrect {
+    background-color: #f44336;
+    color: white;
+}
+
+.reponse-index {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 24px;
+    height: 24px;
+    background-color: #FF7D00;
+    color: white;
+    border-radius: 50%;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.reponse-text {
+    flex: 1;
+}
+
+.zoneSaisie {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+#btnQuestionSuivante {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.8rem 1.5rem;
+    background-color: #FF7D00;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+#btnQuestionSuivante i {
+    margin-right: 8px;
+}
+
+#btnQuestionSuivante:hover {
+    background-color: #45a049;
+}
+
+#btnQuestionSuivante:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+.zoneScore {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.zoneScore i {
+    margin-right: 8px;
+    color: #4CAF50;
+}
+
+.zonePartage {
+    text-align: center;
+}
+
+.zonePartage button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.8rem 1.5rem;
+    background-color: #2196F3;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.zonePartage button i {
+    margin-right: 8px;
+}
+
+.zonePartage button:hover {
+    background-color: #0b7dda;
+}
+
+/* Popup */
+.popupBackground {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0,0,0,0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.popupBackground.active {
+    display: flex;
+}
+
+.popup {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 500px;
+}
+
+.popup > div:first-child {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.popup > div:first-child i {
+    margin-right: 8px;
+    color: #2196F3;
+}
+
+.popup form {
+    display: flex;
+    flex-direction: column;
+}
+
+.popup label {
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+}
+
+.popup label i {
+    margin-right: 8px;
+    width: 16px;
+    color: #e35e10d8;
+}
+
+.popup input {
+    padding: 0.5rem;
+    margin-top: 0.5rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+#btnEnvoyerMail {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1.5rem;
+    padding: 0.8rem;
+    background-color: rgba(255, 98, 0, 0.902);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#btnEnvoyerMail i {
+    margin-right: 8px;
+}
+
+#erreurMessage {
+    color: #f44336;
+    margin-top: 1rem;
+}
+
+/* Animation pour l'icône de chargement */
+.fa-spin {
+    animation: fa-spin 2s infinite linear;
+}
+
+@keyframes fa-spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
